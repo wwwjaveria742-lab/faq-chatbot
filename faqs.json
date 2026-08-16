@@ -1,0 +1,62 @@
+[
+  {
+    "question": "What is Python?",
+    "answer": "Python is a high-level, interpreted programming language known for its simple, readable syntax. It is widely used in web development, data science, automation, and AI."
+  },
+  {
+    "question": "How do I install Python?",
+    "answer": "You can download and install Python from the official website python.org. Choose the installer for your operating system and follow the setup instructions."
+  },
+  {
+    "question": "What is a variable in Python?",
+    "answer": "A variable is a name used to store a value in memory. In Python, you don't need to declare a type; you simply assign a value using the '=' operator, e.g. x = 10."
+  },
+  {
+    "question": "What is the difference between a list and a tuple?",
+    "answer": "Lists are mutable (can be changed after creation) and use square brackets [], while tuples are immutable (cannot be changed) and use parentheses ()."
+  },
+  {
+    "question": "How do I create a function in Python?",
+    "answer": "You define a function using the 'def' keyword followed by the function name and parentheses, e.g. def greet(): print('Hello')."
+  },
+  {
+    "question": "What is a dictionary in Python?",
+    "answer": "A dictionary is a collection of key-value pairs enclosed in curly braces {}. It allows fast lookup of values using unique keys, e.g. {'name': 'Alice', 'age': 25}."
+  },
+  {
+    "question": "How do I handle errors in Python?",
+    "answer": "You can handle errors using try-except blocks. Code that might raise an error goes inside 'try', and the handling logic goes inside 'except'."
+  },
+  {
+    "question": "What are Python libraries?",
+    "answer": "Python libraries are collections of pre-written code (modules) that you can import and use in your programs, such as NumPy for numerical computing or Pandas for data analysis."
+  },
+  {
+    "question": "What is pip?",
+    "answer": "Pip is Python's package manager. It is used to install, update, and manage third-party libraries, e.g. 'pip install requests'."
+  },
+  {
+    "question": "What is the difference between Python 2 and Python 3?",
+    "answer": "Python 3 is the current, actively maintained version with improved syntax and features. Python 2 reached end of life in 2020 and is no longer supported."
+  },
+  {
+    "question": "How do I comment code in Python?",
+    "answer": "Use the '#' symbol for single-line comments, or triple quotes \"\"\" \"\"\" for multi-line comments and docstrings."
+  },
+  {
+    "question": "What is a loop in Python?",
+    "answer": "A loop lets you repeat a block of code multiple times. Python has two main types: 'for' loops (iterate over a sequence) and 'while' loops (repeat while a condition is true)."
+  },
+  {
+    "question": "What is object-oriented programming in Python?",
+    "answer": "Object-oriented programming (OOP) is a style of programming based on 'objects' that contain data and behavior. Python supports OOP through classes and objects."
+  },
+  {
+    "question": "How do I read a file in Python?",
+    "answer": "You can read a file using the built-in open() function, e.g. with open('file.txt', 'r') as f: content = f.read()."
+  },
+  {
+    "question": "What is virtual environment in Python?",
+    "answer": "A virtual environment is an isolated Python environment that lets you install packages for a specific project without affecting your global Python installation. Create one with 'python -m venv venv'."
+  }
+]
